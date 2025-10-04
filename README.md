@@ -1,46 +1,44 @@
-# 🤖 AI-Powered Bug Reproducer
+# AI-Powered Bug Reproducer
 
-> **הפתרון המדהים לבעיה שכל QA מכיר!**
+An intelligent system that automatically analyzes bug reports, generates test scripts, and reproduces bugs using AI and browser automation.
 
-מערכת AI מתקדמת שמקבלת דוח באג, מנתחת אותו עם בינה מלאכותית, יוצרת סקריפט אוטומטי ומשחזרת את הבאג עם צילומי מסך ותיעוד מלא.
+## Key Features
 
-## ✨ תכונות מדהימות
+- **AI-Powered Analysis** - OpenAI GPT analyzes bug reports and understands what needs to be reproduced
+- **Full Automation** - Playwright/Puppeteer creates and runs automated test scripts
+- **Visual Documentation** - Screenshots and video recording of every step in the process
+- **Detailed Reports** - Comprehensive analysis with statistics and detailed results
+- **Modern UI** - Clean and intuitive interface with glassmorphism design
+- **High Performance** - Parallel processing and instant results
 
-- 🧠 **ניתוח AI מתקדם** - OpenAI GPT מנתח את דוח הבאג ומבין מה צריך לשחזר
-- 🎭 **אוטומציה מלאה** - Playwright/Puppeteer יוצרים ומריצים סקריפטים אוטומטיים
-- 📸 **תיעוד ויזואלי** - צילומי מסך ווידאו של כל שלב בתהליך
-- 📊 **דוחות מפורטים** - ניתוח סטטיסטיקות ותוצאות מפורטות
-- 🎨 **ממשק Apple-like** - עיצוב יפה ומודרני עם glassmorphism
-- ⚡ **ביצועים מהירים** - עיבוד מקבילי ותוצאות מיידיות
+## Quick Installation
 
-## 🚀 התקנה מהירה
-
-### דרישות מוקדמות
+### Prerequisites
 - Node.js 18+ 
-- npm או yarn
-- מפתח OpenAI API
+- npm or yarn
+- OpenAI API key
 
-### התקנה
+### Installation
 ```bash
-# שכפול הפרויקט
-git clone <repository-url>
+# Clone the repository
+git clone https://github.com/yarinh5/AI-Powered-Bug-Reproducer.git
 cd AI-Powered-Bug-Reproducer
 
-# התקנת תלויות
+# Install dependencies
 npm install
 
-# הגדרת משתני סביבה
+# Set up environment variables
 cp env.example .env
-# ערוך את .env והוסף את מפתח OpenAI שלך
+# Edit .env and add your OpenAI API key
 
-# התקנת דפדפנים עבור Playwright
+# Install browsers for Playwright
 npx playwright install
 
-# הפעלת השרת
+# Start the server
 npm start
 ```
 
-### הגדרת משתני סביבה
+### Environment Variables
 ```env
 # OpenAI Configuration
 OPENAI_API_KEY=your_openai_api_key_here
@@ -57,58 +55,58 @@ VIEWPORT_WIDTH=1920
 VIEWPORT_HEIGHT=1080
 ```
 
-## 🎯 איך זה עובד?
+## How It Works
 
-### 1. הזנת דוח באג
-- כותרת הבאג
-- תיאור מפורט
-- כתובת האתר
-- שלבי שחזור
-- התנהגות צפויה vs בפועל
+### 1. Bug Report Input
+- Bug title
+- Detailed description
+- Website URL
+- Reproduction steps
+- Expected vs actual behavior
 
-### 2. ניתוח AI
-- GPT מנתח את הדוח
-- מזהה את סוג הבעיה
-- יוצר תוכנית שחזור
-- מעריך רמת ביטחון
+### 2. AI Analysis
+- GPT analyzes the report
+- Identifies the problem type
+- Creates reproduction plan
+- Estimates confidence level
 
-### 3. יצירת סקריפט
-- Playwright/Puppeteer יוצר קוד אוטומטי
-- כולל assertions ובדיקות
-- ניהול שגיאות מתקדם
+### 3. Script Generation
+- Playwright/Puppeteer creates automated code
+- Includes assertions and validations
+- Advanced error handling
 
-### 4. הרצה ותיעוד
-- הסקריפט רץ בדפדפן
-- צילומי מסך בכל שלב
-- הקלטת וידאו מלאה
-- לוגים מפורטים
+### 4. Execution and Documentation
+- Script runs in browser
+- Screenshots at every step
+- Full video recording
+- Detailed logs
 
-### 5. דוח סופי
-- תוצאות מפורטות
-- סטטיסטיקות
-- המלצות לשיפור
+### 5. Final Report
+- Detailed results
+- Statistics
+- Improvement recommendations
 
-## 📱 ממשק משתמש
+## User Interface
 
-### דף שחזור באגים
-- טופס פשוט להזנת פרטי הבאג
-- ניתוח AI מיידי
-- תוצאות ויזואליות
+### Bug Reproduction Page
+- Simple form for bug details input
+- Instant AI analysis
+- Visual results
 
-### דף דוחות
-- רשימת כל הבאגים שנבדקו
-- פילטרים וחיפוש
-- ייצוא דוחות
+### Reports Page
+- List of all tested bugs
+- Filters and search
+- Report export
 
-### דף סטטיסטיקות
-- גרפים ומספרים
-- ניתוח מגמות
-- מדדי ביצועים
+### Statistics Page
+- Charts and numbers
+- Trend analysis
+- Performance metrics
 
-## 🛠️ API Reference
+## API Reference
 
 ### POST /api/bugs/analyze
-מנתח דוח באג עם AI
+Analyzes a bug report using AI
 ```json
 {
   "title": "Login button not working",
@@ -123,7 +121,7 @@ VIEWPORT_HEIGHT=1080
 ```
 
 ### POST /api/bugs/reproduce
-מריץ את תהליך השחזור המלא
+Runs the complete reproduction process
 ```json
 {
   "bugReport": { ... },
@@ -132,74 +130,74 @@ VIEWPORT_HEIGHT=1080
 ```
 
 ### GET /api/reports
-מחזיר רשימת דוחות
+Returns list of reports
 
 ### GET /api/reports/stats
-מחזיר סטטיסטיקות
+Returns statistics
 
-## 🧪 בדיקות
+## Testing
 
 ```bash
-# הרצת בדיקות
+# Run tests
 npm test
 
-# בדיקות Playwright
+# Playwright tests
 npm run playwright
 
-# בדיקות עם דפדפנים
+# Tests with browsers
 npx playwright test --headed
 ```
 
-## 📁 מבנה הפרויקט
+## Project Structure
 
 ```
 AI-Powered-Bug-Reproducer/
 ├── src/
-│   ├── controllers/          # בקרי API
-│   ├── services/            # שירותי ליבה (AI, Browser)
-│   ├── models/              # מודלי נתונים
+│   ├── controllers/          # API controllers
+│   ├── services/            # Core services (AI, Browser)
+│   ├── models/              # Data models
 │   ├── middleware/          # Middleware
-│   ├── utils/               # כלי עזר
-│   └── config/              # הגדרות
+│   ├── utils/               # Utilities
+│   └── config/              # Configuration
 ├── public/
-│   ├── css/                 # עיצוב Apple-like
-│   ├── js/                  # JavaScript frontend
-│   └── index.html           # דף ראשי
-├── tests/                   # קבצי בדיקה שנוצרו
-├── reports/                 # דוחות JSON
-├── screenshots/             # צילומי מסך
-└── logs/                    # לוגים
+│   ├── css/                 # Styling
+│   ├── js/                  # Frontend JavaScript
+│   └── index.html           # Main page
+├── tests/                   # Generated test files
+├── reports/                 # JSON reports
+├── screenshots/             # Screenshots
+└── logs/                    # Logs
 ```
 
-## 🔧 התאמה אישית
+## Customization
 
-### שינוי מודל AI
+### Changing AI Model
 ```javascript
 // src/services/aiService.js
 const completion = await this.openai.chat.completions.create({
-  model: "gpt-4-turbo", // או כל מודל אחר
+  model: "gpt-4-turbo", // or any other model
   // ...
 });
 ```
 
-### הגדרת דפדפן
+### Browser Configuration
 ```javascript
 // src/services/browserService.js
 this.browserType = "firefox"; // chromium, firefox, webkit
-this.headless = false; // להרצה עם UI
+this.headless = false; // run with UI
 ```
 
-### הוספת בדיקות מותאמות
+### Adding Custom Tests
 ```javascript
 // tests/custom-test.js
 const { test, expect } = require('@playwright/test');
 
 test('custom bug reproduction', async ({ page }) => {
-  // הקוד שלך כאן
+  // Your code here
 });
 ```
 
-## 🚀 דפלוי
+## Deployment
 
 ### Docker
 ```dockerfile
@@ -224,33 +222,17 @@ git push heroku main
 vercel --prod
 ```
 
-## 🤝 תרומה לפרויקט
+## Contributing
 
-1. Fork הפרויקט
-2. צור branch חדש (`git checkout -b feature/amazing-feature`)
-3. Commit השינויים (`git commit -m 'Add amazing feature'`)
-4. Push ל-branch (`git push origin feature/amazing-feature`)
-5. פתח Pull Request
+1. Fork the project
+2. Create a new branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+6. 
+## Acknowledgments
 
-## 📄 רישיון
-
-MIT License - ראה [LICENSE](LICENSE) לפרטים
-
-## 🙏 תודות
-
-- OpenAI עבור GPT API
-- Microsoft Playwright עבור אוטומציה
-- Google Puppeteer עבור תמיכה נוספת
-- Tailwind CSS עבור עיצוב
-
-## 📞 יצירת קשר
-
-- GitHub Issues: [דווח על באג או בקש תכונה](https://github.com/your-repo/issues)
-- Email: your-email@example.com
-- LinkedIn: [הפרופיל שלך](https://linkedin.com/in/your-profile)
-
----
-
-**⚡ בנוי עם ❤️ בישראל**
-
-*"מעתה, כל באג יקבל את הטיפול הראוי לו!"* 🐛✨
+- OpenAI for GPT API
+- Microsoft Playwright for automation
+- Google Puppeteer for additional support
+- Tailwind CSS for styling
